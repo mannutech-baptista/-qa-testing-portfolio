@@ -27,6 +27,7 @@ Ferramenta: Manual, Chrome no Windows
 
 **Esperado:** Cada produto mostrar sua foto correta
 **Aconteceu:** Sauce Labs Backpack mostrou foto errada, Bike Light também
-**Evidência:** <img width="712" height="326" alt="image" src="https://github.com/user-attachments/assets/dae026d9-8fb8-481e-8010-483bc2926feb" />
+**Evidência:**
+<img width="712" height="326" alt="image" src="https://github.com/user-attachments/assets/dae026d9-8fb8-481e-8010-483bc2926feb" />
 
 **Severidade:** Média
