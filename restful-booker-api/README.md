@@ -34,7 +34,8 @@ Projeto prático de validação de API REST desenvolvido com **Postman**, aplica
 * **Resultado Atual:** A API aceita os dados inválidos, grava a reserva no banco de dados e retorna status **`200 OK`** com um `bookingid` válido.
 
 ### 📸 Evidência do Bug
-![Evidência Bug Data Inválida](./evidencia-bug-data-invalida.png)
+![Evidência Bug Data Inválida](./evidencia-bug-data-invalida.png.png)
+
 
 ---
 
