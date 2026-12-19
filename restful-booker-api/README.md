@@ -42,4 +42,4 @@ Projeto prático de validação de API REST desenvolvido com **Postman**, aplica
 ## 📂 Arquivos do Projeto
 
 * `Restful-Booker API Tests.postman_collection.json` — Coleção exportada do Postman pronta para importação e execução.
-* `evidencia-bug-data-invalida.png` — Captura de tela comprovando a falha de validação de datas no `CT-05`.
+* `evidencia-bug-data-invalida.png.png` — Captura de tela comprovando a falha de validação de datas no `CT-05`.
