@@ -1,16 +1,20 @@
 # QA Testing Portfolio
 
-Portfólio de Quality Assurance (QA) com foco em testes manuais, identificação de defeitos, documentação de cenários de teste e evidências.
+Portfólio de Quality Assurance (QA) com foco em testes manuais, testes de API, identificação de defeitos, documentação de cenários de teste (incluindo BDD/Gherkin) e evidências.
 
-## Sobre o projeto
+## 🗂️ Índice de Projetos
 
-Este repositório reúne meus primeiros projetos práticos na área de Quality Assurance, demonstrando minha evolução em testes de software e qualidade.
+* **Projeto 1:** Testes Funcionais Web & BDD — SauceDemo *(abaixo)*
+* **Projeto 2:** [Testes de API REST & Bug Report — Restful-Booker (Postman)](./restful-booker-api)
+* **Projeto 3:** [Testes de API REST & Autenticação JWT — ServeRest (Postman)](./serverest-api)
+
+---
 
 ## Projeto 1 — Testes Funcionais de Login | SauceDemo
 
 **Aplicação testada:** https://www.saucedemo.com/
 
-**Tipo de teste:** Testes funcionais manuais
+**Tipo de teste:** Testes funcionais manuais e especificação em BDD (Gherkin)
 
 **Ambiente:**
 - Sistema operacional: Windows
@@ -27,7 +31,29 @@ Este repositório reúne meus primeiros projetos práticos na área de Quality A
 | CT-004 | Login com password vazio | Mensagem "Password is required" | PASSOU |
 | CT-005 | Login com usuário bloqueado | Mensagem de usuário bloqueado exibida | PASSOU |
 
-### 2. Defeito identificado
+### 2. Cenários de teste em BDD (Gherkin)
+
+Critérios de aceite da funcionalidade de autenticação estruturados na sintaxe **Gherkin** (`Dado / Quando / Então`):
+
+```gherkin
+Funcionalidade: Autenticação de usuário no SauceDemo
+
+  Cenário: Login com sucesso utilizando credenciais válidas
+    Dado que o usuário está na página de login do SauceDemo
+    Quando ele informa o usuário "standard_user"
+    E informa a senha "secret_sauce"
+    E clica no botão "LOGIN"
+    Então o sistema deve redirecionar para o catálogo de produtos
+
+  Cenário: Tentativa de login com usuário bloqueado
+    Dado que o usuário está na página de login do SauceDemo
+    Quando ele informa o usuário "locked_out_user"
+    E informa a senha "secret_sauce"
+    E clica no botão "LOGIN"
+    Então o sistema deve exibir a mensagem de erro "Epic sadface: Sorry, this user has been locked out."
+```
+
+### 3. Defeito identificado
 
 **ID:** BUG-001
 
@@ -56,7 +82,7 @@ Foram identificadas imagens incorretas em produtos como Sauce Labs Backpack e Sa
 
 **Status:** Defeito identificado e reproduzido.
 
-### 3. Evidências do defeito
+### 4. Evidências do defeito
 
 **Evidência 01 — Sauce Labs Backpack**
 
@@ -71,6 +97,7 @@ Foram identificadas imagens incorretas em produtos como Sauce Labs Backpack e Sa
 ## Conhecimentos praticados
 
 - Testes funcionais manuais
+- Especificação de cenários em BDD (Gherkin)
 - Testes positivos e negativos
 - Validação de campos obrigatórios
 - Testes de autenticação
