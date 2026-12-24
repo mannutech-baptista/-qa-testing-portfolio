@@ -15,7 +15,7 @@ Bem-vindo(a) ao meu portfólio técnico de **Quality Assurance (QA)**. Aqui reú
 ---
 
 ## ⚙️ Outros Portfólios Técnicos
-* **Automação de Processos & Workflows (n8n + Docker):** [Acesse o repositório process-automation-workflows](https://github.com)
+* **Automação de Processos & Workflows (n8n + Docker):** [Acesse o repositório (https://github.com](https://github.com/mannutech-baptista/n8n-workflow-automations-)
 
 ---
 
