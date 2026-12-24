@@ -14,6 +14,11 @@ Bem-vindo(a) ao meu portfólio técnico de **Quality Assurance (QA)**. Aqui reú
 
 ---
 
+## ⚙️ Outros Portfólios Técnicos
+* **Automação de Processos & Workflows (n8n + Docker):** [Acesse o repositório process-automation-workflows](https://github.com)
+
+---
+
 ## 🛠️ Habilidades & Ferramentas Praticadas
 * **Testes Funcionais & Exploratórios:** Elaboração de Casos de Teste, critérios de aceite, técnicas de caixa-preta e validação ponta a ponta.
 * **BDD & Documentação:** Escrita de cenários em **Gherkin** (`Dado / Quando / Então`) e Bug Reports reproduzíveis.
