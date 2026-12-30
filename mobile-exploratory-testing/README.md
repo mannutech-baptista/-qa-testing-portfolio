@@ -10,7 +10,7 @@ Independent exploratory and usability testing conducted on two Android mobile ap
 - **Deliverable:** Documented positive findings and actionable usability/localization improvement opportunities in a structured report shared directly with the developer.
 
 ## Report
-- [Initial Exploratory Testing Feedback — Edible & Canto (PDF)](./Initial%20Exploratory%20Testing%20Feedback%20-%20Edible%20%26%20Canto.pdf)
+- [Initial Exploratory Testing Feedback — Edible & Canto (PDF)](./Initial_Exploratory_Testing_Feedback_Manuela_Pereira.pdf)
 
 ## Skills Applied
 `Mobile App Testing (Android)` · `Exploratory Testing` · `Usability Evaluation` · `Localization Review` · `Test Documentation`
