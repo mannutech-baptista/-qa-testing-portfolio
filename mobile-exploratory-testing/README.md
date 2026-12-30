@@ -4,13 +4,13 @@
 Independent exploratory and usability testing conducted on two Android mobile applications (**Edible** and **Canto**), developed by Menderes Uçar, during closed beta testing on Google Play.
 
 ## Scope & Activities
-- Installed and tested both applications across two separate Android devices and Google accounts.
-- Explored user onboarding, screen navigation, core features, and UI responsiveness.
-- Evaluated localization accuracy (Portuguese/English), usability, and overall user experience.
-- Documented structured improvement suggestions and exploratory findings in a formal report shared directly with the developer.
+- **Environment:** Android (Motorola Moto G05) and secondary Android device with separate Google accounts.
+- **Edible:** Tested initial launch/loading behavior, onboarding, screen navigation, content discovery, and Portuguese/English localization consistency.
+- **Canto:** Tested registration, navigation, theme customization (Milk, Neon, Black), language selection, search filters, and poem creation/publishing flow.
+- **Deliverable:** Documented positive findings and actionable usability/localization improvement opportunities in a structured report shared directly with the developer.
 
-## Deliverables
-- [Initial Exploratory Testing Feedback Report (PDF)](./Initial%20Exploratory%20Testing%20Feedback%20-%20Edible%20&%20Canto.pdf)
+## Report
+- [Initial Exploratory Testing Feedback — Edible & Canto (PDF)](./Initial%20Exploratory%20Testing%20Feedback%20-%20Edible%20%26%20Canto.pdf)
 
 ## Skills Applied
 `Mobile App Testing (Android)` · `Exploratory Testing` · `Usability Evaluation` · `Localization Review` · `Test Documentation`
